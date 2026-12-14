@@ -1,0 +1,241 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+h2{
+    margin-left: 20px;
+}
+.navbar{
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    font-family:'poppins',sans-serif ;
+}
+.menu{
+    justify-content: space-between;
+    display: flex;
+    gap: 35px;
+}
+.hero{
+text-align: right;
+margin-right: 0px;
+margin-top: 0px;
+font-family:'poppins',sans-serif ;
+font-weight: lighter;
+font-size: larger;
+background-size: cover;
+padding: 60px 100px;
+    height: 400px;
+    
+    color: black;
+}
+
+ header {
+    background-image: url("https://images.squarespace-cdn.com/content/v1/691391290bb96f4fcb51f4f9/6e3aec35-8c03-4110-8e2d-75379403b98a/warm-minimalism-yogaraum-naturtoene-licht.webp");
+    background-size: cover;
+    background-position: center;
+}
+h1{
+    font-weight: lighter;
+    font-family:'poppins',sans-serif ;
+}
+.btn{
+margin-top: 20px;
+padding: 4px;
+background-color: black;
+color: white;
+border: 2px solid black;
+height: 30px;
+width: 110px;
+}
+.btn:hover{
+    background-color:#f7efe5 ;
+    color: black;
+}
+p{
+    margin-top: 4px;
+    padding:5px ;
+font-family:'poppins',sans-serif ;
+}
+
+
+#explore{
+     background-color: white;
+    text-align: center;
+
+/* justify-content: center; */
+font-family:'poppins',sans-serif ;
+
+padding: 50px 40px ;
+
+    
+}
+#explore h1{
+    margin-bottom: 10px;
+}
+#explore  p{
+    margin-bottom: 35px;
+}
+
+.item {
+    width: 300px;
+    text-align: center;
+}
+
+.item h3 {
+    margin: 15px 0 5px;
+    font-weight: 400;
+}
+
+.item p {
+    margin: 0;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.item p:hover {
+    text-decoration: underline;
+}
+
+.vase{
+    display: flex;
+    height: 400px;
+    width: 300px;
+    background-image: url("https://plus.unsplash.com/premium_photo-1676836059659-161e0d6ea49e?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D");
+    background-size: cover;
+    background-position: center;
+     justify-content: center; 
+        background-repeat: no-repeat;
+
+}
+.clock{
+    display: flex;
+     height: 400px;
+    width: 300px;
+    background-image:url("https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D") ;
+background-size: cover;
+     background-position: center; 
+    justify-content: center; 
+    background-repeat: no-repeat;
+}
+.lamp{
+    display: flex;
+     height: 400px;
+    width: 300px;
+    background-size: cover;
+    background-position: center 40%; 
+     justify-content: center; 
+        background-repeat: no-repeat;
+        background-image: url("https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800");
+
+}
+.product{
+    display: flex;
+    /* justify-content: space-between;
+    margin-right: 50px;
+    margin-left: 50px; */
+    justify-content: center;
+    gap: 40px;
+}
+
+#about{
+    background-color:#f7efe5 ;
+    display: flex;
+    /* flex-direction: row; */
+    align-items: center;
+    width: 100%;
+    flex-direction: row;
+}
+ .about-text{
+width: 35%;
+padding: 40px;
+box-sizing: border-box;
+ }   
+ .about-text h2{
+    margin: 0 0 25px 0;
+    font-weight: 300;
+    font-size: 32px;
+    font-family:'poppins',sans-serif ;
+
+ }
+ .about-text p{
+    margin: 15px 0;
+    padding: 0;
+    font-size: 16px;
+
+}
+    
+    
+    
+    
+
+
+.about-img{
+    /* width: 800px; */
+    background-size: cover;
+    /* height: 300px; */
+    width: 65%;
+    height: 400px;
+    flex-direction: row;
+    background-position: center;
+    background-image: url("https://www.spryinterior.com/cdn/shop/files/floating_shelves_c6f1b507-0c45-4ed7-9f7e-e1ec0640ff97.png?v=1727859771&width=1800");
+    background-repeat: no-repeat;
+    
+
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 40px;
+    background-color: white;
+    font-family: 'poppins', sans-serif;
+    gap:20px;
+    
+    
+}
+.footer-logo h1{
+    font-family: serif;
+    font-weight: 400;
+}
+.footer-logo p,
+.footer-links p,
+.newsletter p{
+    font-size: 12px;
+    margin-top: 10px;
+    padding: 0%;
+
+}
+.footer-links h3,
+.newsletter h3{
+    font-size: 18px;
+    font-weight: 400;
+    margin: 0%;
+}
+.newsletter input{
+    width: 180px;
+    padding: 8px;
+    margin-top: 15px;
+    display: block;
+    margin-bottom: 10px;
+    border: 2px solid black;
+}
+.newsletter button{
+    display: block;
+    width: 200px;
+    padding: 8px;
+    margin-top: 12x;
+    background-color: black;
+    color: white;
+    border: none;
+}
+.newsletter button{
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.newsletter button:hover{
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+}
